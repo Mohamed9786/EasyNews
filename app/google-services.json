@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "22154313662",
+    "project_id": "easynews-90188",
+    "storage_bucket": "easynews-90188.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22154313662:android:6473150397cd1de74043ef",
+        "android_client_info": {
+          "package_name": "com.example.easynews"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjIn_9MpnUVzVEbS0i4YUflAax29pEA0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
